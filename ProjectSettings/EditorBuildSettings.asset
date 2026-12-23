@@ -6,7 +6,10 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/SampleScene.unity
+    path: Assets/Scenes/Main.unity
     guid: 99c9720ab356a0642a771bea13969a05
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: bd532abdbbe967d41ba41906f64520c2, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: effb614c10e86be41b72ed8c122272ad, type: 2}
+    xr.sdk.mock-hmd.settings: {fileID: 11400000, guid: a8fed5c504f53e14d8ce3708f3dead29, type: 2}

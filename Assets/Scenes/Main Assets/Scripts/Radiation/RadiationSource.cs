@@ -1,16 +1,19 @@
+using System;
 using UnityEngine;
 
 public class RadiationSource : MonoBehaviour
 {
     [Header("For Calculating Radiation")]
 
-    [Tooltip("Bwah")]
+    [Tooltip("In Roentgens pls")]
     public float initialIntensity = 0;
 
     [Tooltip("In Meters pls")]
     public float initialDistance = 0;
 
-    private float playerDistance = 0;
+    public GameObject prdObject;
+  
+    private float prdDistance;
     private GameObject player;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -22,7 +25,21 @@ public class RadiationSource : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        CalculateRoentgens();
+    }
+
+    private float CalculateRoentgens()
+    {
+        float roentogens;
+
         //Note its in meters
-        playerDistance = Vector3.Distance(player.transform.position, transform.position);
+        prdDistance = Vector3.Distance(prdObject.transform.position, transform.position);
+        
+        float initialDistanceSqr = initialDistance * initialDistance;
+        float prdDistanceSqr = prdDistance * prdDistance;
+
+        roentogens = (initialIntensity * initialDistanceSqr) / prdDistanceSqr;
+
+        return roentogens;
     }
 }

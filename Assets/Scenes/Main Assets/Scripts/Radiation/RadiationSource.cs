@@ -10,8 +10,6 @@ public class RadiationSource : MonoBehaviour
 
     [Tooltip("In Meters pls")]
     public float initialDistance = 0;
-
-    public GameObject prdObject;
   
     private float prdDistance;
     private GameObject player;
@@ -22,13 +20,7 @@ public class RadiationSource : MonoBehaviour
         player = PlayerReference.instance.gameObject;
     }
 
-    // Update is called once per frame
-    void Update()
-    {
-        CalculateRoentgens();
-    }
-
-    private float CalculateRoentgens()
+    public float CalculateRoentgens(GameObject prdObject)
     {
         float roentogens;
 

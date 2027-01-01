@@ -21,7 +21,7 @@ public class ToolSocketBehavior : MonoBehaviour
     void FixedUpdate()
     {
         isHeld = toolInteractableScript.isSelected;
-        Debug.Log(isHeld);
+        //Debug.Log(isHeld);
         //If player doesnt hold object, teleport to socket
         if (!isHeld)
         {

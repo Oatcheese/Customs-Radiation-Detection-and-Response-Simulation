@@ -5,7 +5,7 @@ public class RadiationSource : MonoBehaviour
 {
     [Header("For Calculating Radiation")]
 
-    [Tooltip("In Roentgens pls")]
+    [Tooltip("In m/Rh (mini-Roentgens 10-3) pls")]
     public float initialIntensity = 0;
 
     [Tooltip("In Meters pls")]

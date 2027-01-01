@@ -5,16 +5,12 @@ public class PRDRadiationHandler : MonoBehaviour
 {
     public RadiationSource radScript;
     public TMP_Text text;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
 
     // Update is called once per frame
     void Update()
     {
         float roentogen = radScript.CalculateRoentgens(gameObject);
-        text.text = roentogen.ToString();
+        roentogen = Mathf.Round(roentogen * 1000) / 1000;
+        text.text = "mR/h " + roentogen.ToString();
     }
 }
